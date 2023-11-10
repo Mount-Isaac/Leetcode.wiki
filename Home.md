@@ -18,10 +18,10 @@ Welcome to the Leetcode wiki!
         </nav>
     </header>
 
-    <pre>
+    <body>
         <h2>Introduction</h2>
         <p>This is the introduction section of your webpage. You can provide an overview of data structures and algorithms here.</p>
-    </pre>
+    </body>
 
     <section id="section2">
         <h2>Arrays</h2>
