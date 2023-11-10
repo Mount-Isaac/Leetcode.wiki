@@ -4,7 +4,6 @@ Welcome to the Leetcode wiki!
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Structures and Algorithms</title>
 </head>
 <body>
     <header>
@@ -19,10 +18,10 @@ Welcome to the Leetcode wiki!
         </nav>
     </header>
 
-    <section id="section1">
+    <pre>
         <h2>Introduction</h2>
         <p>This is the introduction section of your webpage. You can provide an overview of data structures and algorithms here.</p>
-    </section>
+    </pre>
 
     <section id="section2">
         <h2>Arrays</h2>
